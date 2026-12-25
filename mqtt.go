@@ -50,10 +50,6 @@ func (m *Module) Run(ctx context.Context) error {
 	return nil
 }
 
-func (m *Module) Health(ctx context.Context) Health {
-	return m.client.Health(ctx)
-}
-
 func (m *Module) Publish(topic string, payload []byte, qos byte, retained bool) error {
 	return m.client.publish(topic, payload, qos, retained)
 }
