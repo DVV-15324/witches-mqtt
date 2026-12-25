@@ -8,7 +8,7 @@ import (
 type Event struct {
 	DeviceID string          `json:"device_id"`
 	RoomID   string          `json:"room_id"`
-	Payload  json.RawMessage `json:"raw,omitempty"`
+	Payload  json.RawMessage `json:"payload,omitempty"`
 }
 
 type Handler interface {
